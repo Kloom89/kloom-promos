@@ -1,33 +1,19 @@
 {
   "v": 1,
-  "updated": "2026-07-10T18:45:11.258Z",
+  "updated": "2026-07-13T04:10:13.128Z",
   "url": "https://raw.githubusercontent.com/Kloom89/kloom-promos/main/promos.json",
   "apps": {
     "tucora": {
-      "mode": "house",
-      "house": [
-        {
-          "id": "riesgo-calc",
-          "titulo": "RiskCalc — calculá tu riesgo antes de entrar",
-          "texto": "Position sizing instantáneo, offline y gratis. Para cripto, acciones y forex.",
-          "link": "https://riesgo-calc.vercel.app"
-        }
-      ]
+      "mode": "paid",
+      "house": []
     },
     "riesgo-calc": {
-      "mode": "house",
+      "mode": "paid",
       "house": []
     },
     "senda-tarot": {
-      "mode": "house",
-      "house": [
-        {
-          "id": "riesgo-calc",
-          "titulo": "RiskCalc — calculá tu riesgo antes de entrar",
-          "texto": "Position sizing instantáneo, offline y gratis. Para cripto, acciones y forex.",
-          "link": "https://riesgo-calc.vercel.app"
-        }
-      ]
+      "mode": "paid",
+      "house": []
     }
   }
 }
